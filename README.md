@@ -3,7 +3,7 @@
 I tested whether rain and temperature shift the mood of a city's Spotify Top 200 charts.
 I used 7 cities, daily data, April 2018 to March 2019.
 
-![Dashboard](images/dashboard.jpg)
+![Dashboard](dashboard.jpg)
 
 ## Findings
 
@@ -33,12 +33,12 @@ I used 7 cities, daily data, April 2018 to March 2019.
 
 | Step | Tool | File |
 |---|---|---|
-| Daily weather for 8 cities from Open-Meteo | Python | `scripts/01_pull_weather.py` |
-| Shrink the multi-GB Spotify Charts file | Python (Kaggle) | `scripts/02_shrink_charts_kaggle.py` |
-| Match songs to audio features by title and artist, build the daily table | Python | `scripts/03_build_analysis.py` |
-| Pivot table and rain vs dry chart | Excel | `excel/analysis.xlsx` |
-| Plots and regression | R | `scripts/analysis.R` |
-| Dashboard | Power BI | `dashboard/` |
+| Daily weather for 8 cities from Open-Meteo | Python | `01_pull_weather.py` |
+| Shrink the multi-GB Spotify Charts file | Python (Kaggle) | `02_shrink_charts_kaggle.py` |
+| Match songs to audio features by title and artist, build the daily table | Python | `03_build_analysis.py` |
+| Pivot table and rain vs dry chart | Excel | `analysis.xlsx` |
+| Plots and regression | R | `analysis.R` |
+| Dashboard | Power BI | `weather_x_music.pbix` |
 
 Mumbai was dropped because India's Top 200 chart starts only near the end of the window.
 Songs are weighted by chart rank (rank 1 counts 200x, rank 200 counts 1x).
@@ -49,7 +49,7 @@ Songs are weighted by chart rank (rank 1 counts 200x, rank 200 counts 1x).
 - Charts: Kaggle, "Spotify Charts" (dhruvildave)
 - Audio features (valence, energy, tempo): Kaggle, "Spotify Audio Features" (tomigelo)
 
-The raw files are large, so they are not in this repo. `data/analysis.csv` is the final table.
+The raw files are large, so they are not in this repo. `analysis.csv` is the final table.
 
 ## Reproduce
 
